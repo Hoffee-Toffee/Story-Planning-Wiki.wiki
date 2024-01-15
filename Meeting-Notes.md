@@ -1,8 +1,6 @@
-# Meeting Notes / Summaries
-
 * [Monday, 15 January 2024](#15/01/24)
 
-## 15/01/24
+# 15/01/24
 
 Ari Anne
 Meeting Summary:
